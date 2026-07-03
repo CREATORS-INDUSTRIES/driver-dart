@@ -1,0 +1,7 @@
+# Dart
+.dart_tool/
+build/
+pubspec.lock
+
+# Env
+.env
